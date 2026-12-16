@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Databricks Marketplace](https://databricks.com)**  
-
-  Open marketplace powered by the Delta Sharing protocol for discovering, evaluating, and consuming live datasets, Databricks Apps, ML models, and solution accelerators across clouds.
-
-
-
-- **[Snowflake Marketplace](https://snowflake.com)**  
-
-  Cloud data and native application marketplace enabling zero-copy access to live third-party datasets and Snowpark-powered Snowflake Native Apps directly inside customer accounts.
-
-
-
-- **[Hugging Face Hub](https://huggingface.co)**  
-
-  The premier collaborative AI platform and marketplace hosting hundreds of thousands of open-weight models, curated datasets, and interactive Spaces web applications.
-
-
-
-- **[AWS Data Exchange & AWS Marketplace](https://amazon.com)**  
-
-  Cloud catalog and data exchange allowing enterprises to subscribe to, license, and ingest third-party datasets, AI foundation models (Amazon Bedrock), and SaaS containers.
-
-
-
-- **[Google Cloud Marketplace & Analytics Hub](https://google.com)**  
-
-  Enterprise cloud catalog and BigQuery Analytics Hub enabling governed exchange of datasets, Vertex AI models, and pre-configured data infrastructure stacks.
-
-
-
-- **[Microsoft Azure Marketplace](https://microsoft.com)**  
-
-  Cloud solutions and AI model catalog offering enterprise SaaS apps, Azure AI Foundry models, Power BI visuals, and managed data services.
-
-
-
-- **[Salesforce AppExchange](https://salesforce.com)**  
-
-  Enterprise cloud marketplace offering thousands of pre-built CRM extensions, Data Cloud connectors, AI agents, and industry analytics apps.
-
-
-
-- **[Confluent Hub](https://confluent.io)**  
-
-  Centralized registry of verified Apache Kafka connectors, SMT transformations, and stream-processing integrations for real-time event ecosystems.
-
-
-
-- **[Fivetran Connectors Directory](https://fivetran.com)**  
-
-  Managed ELT connector catalog featuring 500+ automated, zero-maintenance pipelines syncing SaaS apps, databases, and ERP systems into cloud warehouses.
-
-
-
-- **[dbt Hub (dbt Labs)](https://getdbt.com)**  
-
-  Official package registry for the dbt ecosystem enabling analytics engineers to install reusable SQL transformation models, macros, and data quality tests.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Azure Marketplace](https://microsoft.com)** | Cloud solutions and AI model catalog offering enterprise SaaS apps, Azure AI Foundry models, Power BI visuals, and managed data services. | Pay-as-you-go starting at $0.008/hr (B1s VM) + third-party marketplace app fees | 30-day free trial with $200 credit (excludes 3rd-party marketplace apps), 12 months of 20+ free services, and 65+ always-free services | ~$3.0T–$4.0T+ market cap (FY26 revenue: $331.83B) |
+| **[Google Cloud Marketplace & Analytics Hub](https://google.com)** | Enterprise cloud catalog and BigQuery Analytics Hub enabling governed exchange of datasets, Vertex AI models, and pre-configured data infrastructure stacks. | BigQuery on-demand starting at $6.25/TiB queried; active storage at $0.02/GiB/month | Always-free tier: 1 TiB/month BigQuery query processing and 10 GiB/month active storage | ~$3.0T–$3.6T market cap (Alphabet FY25 revenue: $402.8B) |
+| **[AWS Data Exchange & AWS Marketplace](https://amazon.com)** | Cloud catalog and data exchange allowing enterprises to subscribe to, license, and ingest third-party datasets, AI foundation models (Amazon Bedrock), and SaaS containers. | $0 platform fee; pay-as-you-go per dataset subscription + standard AWS S3 storage ($0.023/GB/mo) and data transfer | 1,000+ free/open data products with $0 subscription fee (standard AWS S3/query charges apply) | ~$2.71T market cap (Amazon FY25 revenue: $716.92B) |
+| **[Salesforce AppExchange](https://salesforce.com)** | Enterprise cloud marketplace offering thousands of pre-built CRM extensions, Data Cloud connectors, AI agents, and industry analytics apps. | Salesforce Starter Suite at $25/user/month + third-party AppExchange app fees | 30-day free trial (no credit card required); Free Suite limited to 2 users | ~$250B+ market cap (FY26 revenue: $41.5B) |
+| **[Databricks Marketplace](https://databricks.com)** | Open marketplace powered by the Delta Sharing protocol for discovering, evaluating, and consuming live datasets, Databricks Apps, ML models, and solution accelerators across clouds. | Pay-as-you-go starting at $0.07/DBU (AI/Model Serving) and $0.10–$0.15/DBU (Data Engineering) + cloud VM costs | 14-day free trial with ~$400 in trial credits (cloud infra costs separate); serverless Free Edition with daily compute/query quotas (non-commercial only) | $190B valuation (2026 private; $7B+ revenue run-rate) |
+| **[Snowflake Marketplace](https://snowflake.com)** | Cloud data and native application marketplace enabling zero-copy access to live third-party datasets and Snowpark-powered Snowflake Native Apps directly inside customer accounts. | Standard Edition starting at ~$2.00/credit + ~$23/TB/month storage | 30-day free trial with $400 in usage credits (ends at 30 days or when $400 is consumed) | ~$90B–$116B market cap (FY26 revenue: $4.68B) |
+| **[Hugging Face Hub](https://huggingface.co)** | The premier collaborative AI platform and marketplace hosting hundreds of thousands of open-weight models, curated datasets, and interactive Spaces web applications. | PRO plan at $9/month; Team plan at $20/user/month | Always-free tier: unlimited public models/datasets and basic ZeroGPU Spaces with standard queue priority | ~$12.9B valuation (Nvidia acquisition agreement, Sep 2026; ~$150M ARR) |
+| **[Confluent Hub](https://confluent.io)** | Centralized registry of verified Apache Kafka connectors, SMT transformations, and stream-processing integrations for real-time event ecosystems. | Consumption-based (eCKUs, connectors, Flink) starting at ~$0.11/hr for Basic Kafka cluster | 30-day free trial with $400 in Confluent Cloud credits | $11B valuation (acquired by IBM, Mar 2026; FY25 revenue: $1.17B) |
+| **[Fivetran Connectors Directory](https://fivetran.com)** | Managed ELT connector catalog featuring 500+ automated, zero-maintenance pipelines syncing SaaS apps, databases, and ERP systems into cloud warehouses. | Standard Plan starting at ~$500 per million Monthly Active Rows (MAR) + $5/connection base fee | 14-day free trial; always-free tier up to 500,000 MAR/month and 5,000 transformation runs | ~$5.6B–$5.87B valuation ($300M+ ARR standalone) |
+| **[dbt Hub (dbt Labs)](https://getdbt.com)** | Official package registry for the dbt ecosystem enabling analytics engineers to install reusable SQL transformation models, macros, and data quality tests. | Starter (Team) tier starting at $100/user/month (up to 5 seats, 15,000 model builds/mo) | Always-free Developer tier: 1 developer seat, 1 project, up to 3,000 successful model builds/month | $4.2B valuation ($100M+ ARR standalone; merged with Fivetran in 2026) |
 
 
 
