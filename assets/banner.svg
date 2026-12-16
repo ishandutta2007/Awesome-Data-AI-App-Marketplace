@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021"/>
+      <stop offset="50%" stop-color="#141b33"/>
+      <stop offset="100%" stop-color="#0d1326"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Glowing Orbs (Background) -->
+  <circle cx="220" cy="160" r="140" fill="url(#orb1)">
+    <animate attributeName="r" values="130;160;130" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="150" r="150" fill="url(#orb2)">
+    <animate attributeName="r" values="140;175;140" dur="7s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Network Flow Lines (Background) -->
+  <g stroke="url(#accentGrad)" stroke-width="1.5" stroke-opacity="0.35" fill="none">
+    <path d="M 80 250 Q 300 180 600 260 T 1120 220" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" values="0;-32" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 100 70 Q 400 120 750 60 T 1100 90" stroke-dasharray="6 10">
+      <animate attributeName="stroke-dashoffset" values="0;32" dur="4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Floating Marketplace Nodes (Background) -->
+  <g fill="#38bdf8" fill-opacity="0.6">
+    <circle cx="140" cy="95" r="4">
+      <animate attributeName="cy" values="95;85;95" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1060" cy="110" r="5" fill="#c084fc">
+      <animate attributeName="cy" values="110;122;110" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="950" cy="245" r="4" fill="#818cf8">
+      <animate attributeName="cy" values="245;235;245" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="230" cy="240" r="3.5">
+      <animate attributeName="cy" values="240;250;240" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top, high contrast) -->
+  <g text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="138" font-size="44" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome Data &amp; AI App Marketplace
+    </text>
+    <rect x="440" y="158" width="320" height="3" rx="1.5" fill="url(#accentGrad)"/>
+    <text x="600" y="196" font-size="19" font-weight="500" fill="#cbd5e1">
+      Curated SaaS Platforms, Open-Source Hubs, Data Exchanges &amp; Model Registries
+    </text>
+    <text x="600" y="228" font-size="14" font-weight="600" fill="#38bdf8" letter-spacing="1.5">
+      CLOUD EXCHANGES  •  CONNECTOR HUBS  •  MODEL REGISTRIES  •  OPEN DATA PORTALS
+    </text>
+  </g>
+</svg>

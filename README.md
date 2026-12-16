@@ -1,46 +1,46 @@
-# Awesome-Data-AI-App-Marketplace
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Data & AI App Marketplace Banner" width="100%" />
+</p>
 
-## Top Data & AI App Marketplace Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Aeesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" />
+  <img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Data-AI-App-Marketplace?style=flat-square" alt="Last Commit" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome Data & AI App Marketplace
 
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Cloud Data & AI App Exchanges, Native Data Apps, Connector Hubs, Model & Dataset Registries, and Open Data Portals*  
-
-**Last updated: December 2026**
-
-
+> **Curated directory of SaaS Data & AI Marketplaces, Cloud Data Exchanges, Native Data Apps, Connector Hubs, Model & Dataset Registries, and Open-Source Data Portals.**  
+> *Last updated: December 2026*
 
 This repository tracks notable **SaaS platforms** and **open-source projects** for **Data & AI App Marketplaces**. These ecosystems enable organizations, data engineers, and AI builders to publish, discover, govern, and deploy native data applications, third-party datasets, pre-trained foundation models, ETL/streaming connectors, and reusable transformation packages directly inside cloud data platforms or self-hosted hubs.
 
-
-
-**Examples** include Databricks Marketplace, Snowflake Marketplace, AWS Data Exchange, Google Cloud Marketplace, Azure Marketplace, Salesforce AppExchange, Confluent Hub, Fivetran Connectors, dbt Hub, and Hugging Face (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for open-source data portals & dataset marketplaces (`CKAN`, `Dataverse`, `OpenDataSoft / Magda`), open data-sharing & catalog protocols (`Delta Sharing`, `Unity Catalog`, `DataHub`, `OpenMetadata`), open AI model/app hubs & registries (`Ollama Library`, `LocalAI`, `MLflow Model Registry`, `Dify`, `Open-WebUI`), and open connector & transformation ecosystems (`Airbyte`, `Meltano Hub`, `dbt Packages`, `Strimzi / Kafka Connect`) — ideal for platform architects, AI engineers, and enterprises building internal or public Data & AI exchanges.
-
-
+**Examples** include Microsoft Azure Marketplace, Google Cloud Analytics Hub, AWS Data Exchange, Salesforce AppExchange, Databricks Marketplace, Snowflake Marketplace, Hugging Face Hub, Confluent Hub, Fivetran Connectors, and dbt Hub.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+---
 
+## 📑 Table of Contents
 
-## Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+---
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The dedicated **Data Marketplace** sector is estimated at **$2.25B–$2.3B** in 2026 (growing at ~19–23% CAGR), while global spending on **AI models, platforms, and application marketplaces** has surged past **$64B–$83B+**. The market is **moderately to highly fragmented** at the edge—split across hyperscaler cloud exchanges (AWS, Azure, GCP), independent data-sharing clouds (Snowflake, Databricks), and specialized open-source AI/connector hubs (Hugging Face, dbt, Airbyte)—though hyperscalers are actively consolidating core enterprise data and AI workflows.
 
-- [Disclaimer](#disclaimer)
+---
 
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,154 +55,118 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Fivetran Connectors Directory](https://fivetran.com)** | Managed ELT connector catalog featuring 500+ automated, zero-maintenance pipelines syncing SaaS apps, databases, and ERP systems into cloud warehouses. | Standard Plan starting at ~$500 per million Monthly Active Rows (MAR) + $5/connection base fee | 14-day free trial; always-free tier up to 500,000 MAR/month and 5,000 transformation runs | ~$5.6B–$5.87B valuation ($300M+ ARR standalone) |
 | **[dbt Hub (dbt Labs)](https://getdbt.com)** | Official package registry for the dbt ecosystem enabling analytics engineers to install reusable SQL transformation models, macros, and data quality tests. | Starter (Team) tier starting at $100/user/month (up to 5 seats, 15,000 model builds/mo) | Always-free Developer tier: 1 developer seat, 1 project, up to 3,000 successful model builds/month | $4.2B valuation ($100M+ ARR standalone; merged with Fivetran in 2026) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Sorted by GitHub stars (descending):
 
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+  Fair-code workflow automation platform with a vast community marketplace of 400+ integrations, AI agent nodes, and reusable automation templates.
 
-
-- **[CKAN](https://github.com)**  
-
-  The world's leading open-source data management and data portal software powering national, enterprise, and research data marketplaces with rich metadata, APIs, and harvesting.
-
-
-
-- **[Delta Sharing (Linux Foundation)](https://github.com)**  
-
-  Open protocol for secure real-time exchange of large datasets across cloud platforms and compute engines—forming the open backbone of modern data marketplaces.
-
-
-
-- **[Unity Catalog (Open Source)](https://github.com)**  
-
-  Open, multi-modal catalog for data and AI governing tabular datasets, unstructured volumes, AI tools/functions, and open Delta Sharing endpoints across engines.
-
-
-
-- **[Airbyte](https://github.com)**  
-
-  Leading open-source data integration platform and connector marketplace offering 350+ community and certified connectors plus a low-code Connector Development Kit (CDK).
-
-
-
-- **[Meltano & Meltano Hub](https://github.com)**  
-
-  Open-source Singer tap/target registry and GitOps-native ELT framework indexing hundreds of community-maintained data extractors, loaders, and utilities.
-
-
-
-- **[Harvard Dataverse](https://github.com)**  
-
-  Open-source research data repository and exchange web application enabling organizations and universities to publish, cite (DOI), version, and share structured datasets.
-
-
-
-- **[Magda](https://github.com)**  
-
-  Federated, open-source data catalog and marketplace platform designed to crawl, index, enrich, and search disparate organizational data assets in one portal.
-
-
-
-- **[DataHub](https://github.com)** & **[OpenMetadata](https://github.com)**  
-
-  Modern open-source metadata platforms and internal data product marketplaces featuring schema discovery, lineage graphs, ownership, and data access workflows.
-
-
-
-- **[MLflow (Model Registry & AI Gateway)](https://github.com)**  
-
-  Industry-standard open-source ML lifecycle platform providing a centralized model and prompt registry for cataloging, versioning, and deploying internal AI models.
-
-
-
-- **[Dify](https://github.com)**  
-
-  Open-source LLM application development platform featuring an internal template marketplace, visual agentic workflows, RAG pipelines, and instant web-app publishing.
-
-
-
-- **[Open-WebUI](https://github.com)**  
-
-  Extensible, self-hosted AI workspace and community hub (`Open WebUI Community`) for sharing custom models, Modelfiles, Python tools, and prompt pipelines across teams.
-
-
-
-- **[Ollama](https://github.com)**  
-
+- **[Ollama](https://github.com/ollama/ollama)** [![GitHub stars](https://img.shields.io/github/stars/ollama/ollama?style=social&color=white)](https://github.com/ollama/ollama/stargazers)  
   Lightweight open-source local LLM runtime paired with a curated open model registry for pulling, customizing, and serving open-weight models via simple tags.
 
+- **[Dify](https://github.com/langgenius/dify)** [![GitHub stars](https://img.shields.io/github/stars/langgenius/dify?style=social&color=white)](https://github.com/langgenius/dify/stargazers)  
+  Open-source LLM application development platform featuring an internal template marketplace, visual agentic workflows, RAG pipelines, and instant web-app publishing.
 
+- **[Open-WebUI](https://github.com/open-webui/open-webui)** [![GitHub stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social&color=white)](https://github.com/open-webui/open-webui/stargazers)  
+  Extensible, self-hosted AI workspace and community hub (`Open WebUI Community`) for sharing custom models, Modelfiles, Python tools, and prompt pipelines across teams.
 
-- **[Streamlit](https://github.com)** & **[Gradio](https://github.com)**  
+- **[vLLM](https://github.com/vllm-project/vllm)** [![GitHub stars](https://img.shields.io/github/stars/vllm-project/vllm?style=social&color=white)](https://github.com/vllm-project/vllm/stargazers)  
+  High-throughput, memory-efficient LLM inference and serving engine powering self-hosted AI model marketplaces and OpenAI-compatible endpoints.
 
-  Foundational open-source Python frameworks powering interactive Data & AI apps, live model demos, and self-service analytics tools inside modern marketplaces.
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+  Modern, enterprise-ready open-source business intelligence and data exploration platform for building and sharing interactive data apps and dashboards.
 
+- **[Streamlit](https://github.com/streamlit/streamlit)** [![GitHub stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
+  Foundational open-source Python framework powering interactive Data & AI apps, live model demos, and self-service analytics tools inside modern marketplaces.
 
+- **[Gradio](https://github.com/gradio-app/gradio)** [![GitHub stars](https://img.shields.io/github/stars/gradio-app/gradio?style=social&color=white)](https://github.com/gradio-app/gradio/stargazers)  
+  Open-source Python library for rapidly building and sharing interactive machine learning web demos, APIs, and Hugging Face Spaces apps.
 
-- **[Apache Polaris (Incubating)](https://github.com)**  
+- **[Backstage (Spotify)](https://github.com/backstage/backstage)** [![GitHub stars](https://img.shields.io/github/stars/backstage/backstage?style=social&color=white)](https://github.com/backstage/backstage/stargazers)  
+  Open platform for building internal developer and data-product portals with self-service software templates, service catalogs, and plugin ecosystems.
 
-  Vendor-neutral open-source Iceberg REST Catalog enabling multi-engine cross-cloud table discovery, credential vending, and governed dataset sharing.
-
-
-
-- **[Ocean Protocol (`ocean.py` / Aquarius)](https://github.com)**  
-
-  Open-source decentralized data exchange stack enabling tokenized dataset publishing, access control, and privacy-preserving Compute-to-Data execution.
-
-
-
-- **[Amundsen (Linux Foundation)](https://github.com)**  
-
-  Open-source data discovery and metadata engine built by Lyft to help analysts and data scientists find, understand, and trust internal tables and dashboards.
-
-
-
-- **[Pulp / Harbor](https://github.com)**  
-
+- **[Harbor](https://github.com/goharbor/harbor)** [![GitHub stars](https://img.shields.io/github/stars/goharbor/harbor?style=social&color=white)](https://github.com/goharbor/harbor/stargazers)  
   CNCF-graduated open-source OCI artifact registry capable of storing, scanning, signing, and distributing containerized Data/AI apps, Helm charts, and ML model bundles.
 
+- **[MLflow](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
+  Industry-standard open-source ML lifecycle platform providing a centralized model and prompt registry for cataloging, versioning, and deploying internal AI models.
 
+- **[Airbyte](https://github.com/airbytehq/airbyte)** [![GitHub stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
+  Leading open-source data integration platform and connector marketplace offering 350+ community and certified connectors plus a low-code Connector Development Kit (CDK).
 
-### Additional Strong Open-Source Options
+- **[Hugging Face `datasets`](https://github.com/huggingface/datasets)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/datasets?style=social&color=white)](https://github.com/huggingface/datasets/stargazers)  
+  Open-source library for programmatic Python access, streaming, and sharing of large-scale AI/ML datasets and evaluation benchmarks.
 
+- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
+  Unified open-source metadata platform and internal data product marketplace featuring schema discovery, lineage graphs, data quality, and governance workflows.
 
+- **[dbt Core](https://github.com/dbt-labs/dbt-core)** [![GitHub stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+  Open-source analytics engineering framework powering modular SQL transformations, testing, and the dbt package ecosystem.
 
-- **[dbt-utils & dbt-expectations](https://github.com)** as flagship open-source packages powering reusable analytics engineering workflows.
+- **[Debezium](https://github.com/debezium/debezium)** [![GitHub stars](https://img.shields.io/github/stars/debezium/debezium?style=social&color=white)](https://github.com/debezium/debezium/stargazers)  
+  Distributed open-source Change Data Capture (CDC) platform providing Kafka Connect connectors to stream real-time database changes.
 
-- **[Apache Kafka Connect & Debezium](https://github.com)** for open-source Change Data Capture (CDC) streaming connectors across operational databases.
+- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
+  Modern open-source metadata platform and internal data product marketplace featuring schema discovery, end-to-end lineage, ownership, and data access workflows.
 
-- **[Hugging Face `huggingface_hub` & `datasets`](https://github.com)** for programmatic Python access to open-source model weights, evaluation benchmarks, and Parquet datasets.
+- **[CKAN](https://github.com/ckan/ckan)** [![GitHub stars](https://img.shields.io/github/stars/ckan/ckan?style=social&color=white)](https://github.com/ckan/ckan/stargazers)  
+  The world's leading open-source data management and data portal software powering national, enterprise, and research data marketplaces with rich metadata, APIs, and harvesting.
 
-- **[Backstage (Spotify)](https://github.com)** for building internal developer and data-product portals with self-service templates and catalog plugins.
+- **[Amundsen (Linux Foundation)](https://github.com/amundsen-io/amundsen)** [![GitHub stars](https://img.shields.io/github/stars/amundsen-io/amundsen?style=social&color=white)](https://github.com/amundsen-io/amundsen/stargazers)  
+  Open-source data discovery and metadata engine built by Lyft to help analysts and data scientists find, understand, and trust internal tables and dashboards.
 
-- Many community **Awesome Data Apps & MCP Server Registries** indexing plug-and-play AI tool connectors and interactive data templates.
+- **[Unity Catalog (Open Source)](https://github.com/unitycatalog/unitycatalog)** [![GitHub stars](https://img.shields.io/github/stars/unitycatalog/unitycatalog?style=social&color=white)](https://github.com/unitycatalog/unitycatalog/stargazers)  
+  Open, multi-modal catalog for data and AI governing tabular datasets, unstructured volumes, AI tools/functions, and open Delta Sharing endpoints across engines.
 
+- **[Meltano](https://github.com/meltano/meltano)** [![GitHub stars](https://img.shields.io/github/stars/meltano/meltano?style=social&color=white)](https://github.com/meltano/meltano/stargazers)  
+  Open-source Singer tap/target registry and GitOps-native ELT framework indexing hundreds of community-maintained data extractors, loaders, and utilities.
 
+- **[Apache Polaris (Incubating)](https://github.com/apache/polaris)** [![GitHub stars](https://img.shields.io/github/stars/apache/polaris?style=social&color=white)](https://github.com/apache/polaris/stargazers)  
+  Vendor-neutral open-source Iceberg REST Catalog enabling multi-engine cross-cloud table discovery, credential vending, and governed dataset sharing.
+
+- **[Harvard Dataverse](https://github.com/IQSS/dataverse)** [![GitHub stars](https://img.shields.io/github/stars/IQSS/dataverse?style=social&color=white)](https://github.com/IQSS/dataverse/stargazers)  
+  Open-source research data repository and exchange web application enabling organizations and universities to publish, cite (DOI), version, and share structured datasets.
+
+- **[Delta Sharing (Linux Foundation)](https://github.com/delta-io/delta-sharing)** [![GitHub stars](https://img.shields.io/github/stars/delta-io/delta-sharing?style=social&color=white)](https://github.com/delta-io/delta-sharing/stargazers)  
+  Open protocol for secure real-time exchange of large datasets across cloud platforms and compute engines—forming the open backbone of modern data marketplaces.
+
+- **[Magda](https://github.com/magda-io/magda)** [![GitHub stars](https://img.shields.io/github/stars/magda-io/magda?style=social&color=white)](https://github.com/magda-io/magda/stargazers)  
+  Federated, open-source data catalog and marketplace platform designed to crawl, index, enrich, and search disparate organizational data assets in one portal.
 
 **Frameworks for building custom systems**: Combine **CKAN / DataHub** (dataset & data-product catalog), **Delta Sharing + Apache Polaris** (open cross-cloud data exchange), **Airbyte / Meltano** (connector marketplace), **Dify + Streamlit** (AI & Data app runtime), and **MLflow / Harbor** (model & artifact registry) for a sovereign Data & AI App Marketplace.
 
+---
 
-
-## How to Contribute
-
-
+## 🤝 How to Contribute
 
 1. Fork the repo.
-
 2. Add/edit entries in `README.md` (follow existing format).
-
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
 4. Submit PR with a short explanation.
 
+---
 
+## ⭐ Star History
 
-Star the repo if you find it useful!
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Data-AI-App-Marketplace&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Data-AI-App-Marketplace&type=date&legend=top-left)
 
+---
 
+## 💖 Support
 
-## Disclaimer
+Thank you for exploring **Awesome Data & AI App Marketplace**! If you find this curated list helpful:
 
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new platforms and open-source tools
+- 📢 **Share** it with your data engineering and AI communities
+- ☕ **Buy me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
 
+---
+
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
+- Pricing, free tier limits, valuations, and GitHub star counts are point-in-time estimates and subject to change.
